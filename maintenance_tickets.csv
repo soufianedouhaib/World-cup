@@ -1,0 +1,6 @@
+ticket_id,unit_number,category,description,urgency_hint,contact_preference,tenant_name,tenant_email,photo_drive_link,scenario
+TKT-2026-08-1001,Unit 4B,handyman,Kitchen cabinet door has come off its hinge and won't close.,routine,email,Sarah Mbeki,sarah.mbeki@example.com,drive://case-folder/TKT-2026-08-1001/cabinet_hinge.png,NO_CERT_DIRECT_DISPATCH
+TKT-2026-08-1002,Unit 12A,electrical,Living room wall outlet sparks when anything is plugged in.,urgent,phone,James Okonkwo,james.okonkwo@example.com,drive://case-folder/TKT-2026-08-1002/outlet_scorch.png,CERT_REQUIRED_VALID_VENDOR
+TKT-2026-08-1003,Unit 7C,electrical,Breaker panel is tripping repeatedly and one breaker is warm to the touch.,urgent,email,Priya Ramanathan,priya.ramanathan@example.com,drive://case-folder/TKT-2026-08-1003/breaker_panel.png,CERT_TOP_VENDOR_EXPIRED_LOOP
+TKT-2026-08-1004,Unit 2D,gas,Faint smell of gas near the water heater closet.,urgent,phone,Michael Turner,michael.turner@example.com,drive://case-folder/TKT-2026-08-1004/water_heater_closet.png,REGULATED_NO_CERT_VENDOR_MANUAL
+TKT-2026-08-1005,Unit 9A,plumbing,"Pipe under the kitchen sink burst, water flooding the floor right now.",emergency,phone,Angela Foster,angela.foster@example.com,drive://case-folder/TKT-2026-08-1005/burst_pipe_flood.png,EMERGENCY_MANAGER_APPROVAL

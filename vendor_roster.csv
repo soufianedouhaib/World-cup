@@ -1,0 +1,7 @@
+vendor_id,vendor_name,trade,rating,proximity_miles,current_job_load,contact_email
+VEN-H01,General Handyman Services,handyman,4.6,3.2,2,dispatch@generalhandyman.example.com
+VEN-E01,Bright Spark Electric,electrical,4.8,2.1,1,jobs@brightspark.example.com
+VEN-E02,Volt Masters,electrical,4.7,1.5,3,ops@voltmasters.example.com
+VEN-E03,Current Solutions,electrical,4.5,4.0,2,service@currentsolutions.example.com
+VEN-G01,SafeGas Co,gas,4.4,5.0,1,callout@safegas.example.com
+VEN-P01,QuickFlow Plumbing,plumbing,4.5,2.8,2,urgent@quickflow.example.com
